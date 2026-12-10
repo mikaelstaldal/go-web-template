@@ -1,6 +1,6 @@
 module github.com/mikaelstaldal/go-web-template
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/go-faster/errors v0.7.1
